@@ -522,3 +522,5 @@ https://www.idsinc.com/*  https://idsinc.com/:splat  301!
 /fr/*  /:splat  301
 /es/*  /:splat  301
 /de/*  /:splat  301
+/context-is-evidence                                             /insights/context-is-evidence/  301
+/context-is-evidence/                                            /insights/context-is-evidence/  301
